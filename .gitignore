@@ -1,0 +1,80 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos de entorno virtual
+venv/
+env/
+ENV/
+.venv/
+# Ignorar carpeta de resultados
+resultados/
+/Alzheimer (Preprocessed Data)
+/dataset_balanceado
+# Archivos de configuración de entorno
+.env
+.env.*
+
+# Distribución / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos de logs
+*.log
+
+# Archivos de pruebas y cobertura
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+
+# Archivos de IDE/editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos Jupyter Notebook
+.ipynb_checkpoints
+
+# Archivos de tipo SQLite
+*.sqlite3
+
+# Archivos de configuración de mypy
+.mypy_cache/
+.dmypy.json
+
+# Archivos de PyInstaller
+*.spec
+
+# Archivos de pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Archivos de documentación generada
+docs/_build/
+
+# Archivos temporales
+*.swp
+*.tmp
