@@ -1,0 +1,10 @@
+                    precision    recall  f1-score   support
+
+      Non_Demented       0.75      0.07      0.12       135
+Very_Mild_Demented       1.00      0.09      0.17        11
+     Mild_Demented       0.77      0.77      0.77       480
+ Moderate_Demented       0.51      0.71      0.60       336
+
+          accuracy                           0.64       962
+         macro avg       0.76      0.41      0.41       962
+      weighted avg       0.68      0.64      0.61       962

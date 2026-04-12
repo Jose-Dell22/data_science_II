@@ -1,0 +1,9 @@
+{
+  "modelo": "EfficientNetV2S_CBAM_v2",
+  "test_loss": 0.9174,
+  "accuracy": 0.5759,
+  "balanced_acc": 0.3385,
+  "macro_f1": 0.3264,
+  "best_val_f1": 0.3088,
+  "minutes": 51.8
+}

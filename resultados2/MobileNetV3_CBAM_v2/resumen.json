@@ -1,0 +1,9 @@
+{
+  "modelo": "MobileNetV3_CBAM_v2",
+  "test_loss": 0.7759,
+  "accuracy": 0.6424,
+  "balanced_acc": 0.4094,
+  "macro_f1": 0.4129,
+  "best_val_f1": 0.3533,
+  "minutes": 122.94
+}

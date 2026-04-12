@@ -15,7 +15,7 @@ resultados/
 # Archivos de configuración de entorno
 .env
 .env.*
-
+.pth
 # Distribución / packaging
 .Python
 build/

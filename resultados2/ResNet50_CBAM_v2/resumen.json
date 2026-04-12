@@ -1,0 +1,9 @@
+{
+  "modelo": "ResNet50_CBAM_v2",
+  "test_loss": 0.7374,
+  "accuracy": 0.6497,
+  "balanced_acc": 0.4594,
+  "macro_f1": 0.4813,
+  "best_val_f1": 0.604,
+  "minutes": 103.67
+}
